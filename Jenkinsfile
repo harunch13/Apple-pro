@@ -38,7 +38,7 @@ pipeline {
                      echo"🚀 Deploying WAR to Tomcat via manager API..."
                      deploy adapters: [
                          tomcat9(
-                             credentialsId: 'amazon-deploy',
+                             credentialsId: 'apple-tomcat-deploy',
                               url: 'http://tomcat:8080/'
                           )
                      ],

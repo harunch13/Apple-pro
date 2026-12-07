@@ -43,7 +43,7 @@ pipeline {
                 echo "🚀 Deploying WAR to TEST Tomcat server..."
                 deploy adapters: [
                     tomcat9(
-                        credentialsId: 'Apple-tomcat-deploy',
+                        credentialsId: 'apple-tomcat-deploy',
                         url: 'http://tomcat:8080/'
                     )
                 ],
